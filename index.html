@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Agência 360</title>
+<meta name="claude:search" content="Página de vendas do Agência 360, um plugin do Claude Code com 15 agentes de IA que funcionam como uma agência de marketing completa. Mostra como funciona, os 15 especialistas, requisitos, três planos de pagamento único, garantia e perguntas frequentes. Visual em azul-marinho, dourado e off-white, com um anel de 15 pontos.">
+<meta name="theme-color" content="#0B253F">
+<meta name="description" content="Uma agência completa de IA dentro do seu Claude: 15 especialistas que pesquisam, criam, publicam e medem com a marca do seu cliente. Pagamento único.">
+<meta property="og:title" content="Agência 360 · uma agência completa de IA dentro do seu Claude">
+<meta property="og:description" content="15 especialistas de IA trabalhando com a marca do seu cliente. Pagamento único, com 1 ano de atualizações.">
+<meta property="og:image" content="https://rafaellcf23.github.io/agencia360/compartilhar.jpg">
+<meta property="og:url" content="https://rafaellcf23.github.io/agencia360/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="icone.png">
+
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#0B253F;--fundo:#08203A;--off:#F6F1E9;--ouro:#D9B36A;--prata:#C9D1CE;--azul:#1F4E8C;color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:24px}
+body{margin:0;background:var(--navy);color:var(--off);font:17px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+a{color:var(--ouro)}
+.w{max-width:1180px;margin:0 auto;padding:0 20px}
+section{padding:72px 0}
+h1{font-size:clamp(40px,6vw,64px);line-height:1.04;font-weight:900;margin:0 0 16px;letter-spacing:-.02em}
+h2{font-size:clamp(30px,4vw,44px);line-height:1.08;font-weight:800;margin:0 0 14px;letter-spacing:-.01em}
+h3{font-size:20px;margin:0 0 6px}
+p{margin:0 0 14px;max-width:66ch}
+.sub{font-size:20px;color:var(--prata)}
+.ouro{color:var(--ouro)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 28px;border-radius:999px;background:var(--ouro);color:var(--navy);font-weight:800;text-decoration:none;font-size:17px;border:0;cursor:pointer}
+.btn:hover{filter:brightness(1.06)}.btn:focus-visible{outline:3px solid var(--off);outline-offset:3px}
+.btn.lin{background:transparent;color:var(--off);box-shadow:inset 0 0 0 2px var(--prata)}
+header.hero{background:radial-gradient(ellipse at 70% 40%,#1F4E8C 0%,#0B253F 62%);padding:28px 0 64px}
+.topo{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:40px;color:var(--prata);font-weight:600;font-size:14px}
+.marca{font-weight:800;color:var(--off);font-size:20px}.marca b{color:var(--ouro)}
+.heroG{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:40px;align-items:center}
+.acoes{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.nota{font-size:14px;color:var(--prata);margin-top:14px}
+#anel{width:100%;max-width:520px;display:block;margin:0 auto}
+#anel text{font-family:Inter,sans-serif}
+.claro{background:var(--off);color:var(--navy)}
+.claro .sub,.claro .cinza{color:#3d5368}
+.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px;margin-top:28px}
+.card{background:#fff;border-radius:16px;padding:24px;box-shadow:0 1px 0 #e4dccf}
+.escuro .card{background:#0F2D4C;box-shadow:none;border:1px solid #1d3f63}
+.num{display:inline-grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--navy);color:var(--ouro);font-weight:800;margin-bottom:12px}
+.etapas{display:grid;gap:10px;margin-top:28px}
+.etapa{display:grid;grid-template-columns:150px minmax(0,1fr);gap:16px;padding:16px 0;border-top:1px solid #1d3f63}
+.etapa .rot{color:var(--ouro);font-weight:700;font-size:15px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{background:#123457;border:1px solid #24496f;border-radius:10px;padding:8px 12px;font-size:15px}
+.chip b{display:block;font-size:15px}.chip span{color:var(--prata);font-size:14px}
+ul.lista{padding:0;margin:16px 0 0;list-style:none}
+ul.lista li{padding:8px 0 8px 30px;position:relative}
+ul.lista li::before{content:"";position:absolute;left:4px;top:15px;width:12px;height:12px;border-radius:50%;background:var(--ouro)}
+.planos{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px;margin-top:32px;align-items:stretch}
+.plano{background:#0F2D4C;border:1px solid #24496f;border-radius:20px;padding:28px;display:flex;flex-direction:column}
+.plano.dest{background:var(--off);color:var(--navy);border:3px solid var(--ouro)}
+.plano .selo{align-self:flex-start;background:var(--ouro);color:var(--navy);font-weight:800;font-size:13px;border-radius:999px;padding:4px 12px;margin-bottom:12px}
+.preco{font-size:46px;font-weight:900;line-height:1;margin:14px 0 4px}
+.preco small{font-size:20px;font-weight:700}
+.plano .det{font-size:14px;color:var(--prata);min-height:42px}
+.plano.dest .det{color:#3d5368}
+.plano ul{margin:16px 0 22px;flex:1}
+.plano.dest ul.lista li::before{background:var(--navy)}
+.plano .btn{width:100%}
+.plano.dest .btn{background:var(--navy);color:var(--off)}
+.faixa{background:var(--ouro);color:var(--navy);padding:40px 0}
+.faixa .w{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px;align-items:center}
+details{border-top:1px solid #d9cfbf;padding:16px 0}
+details summary{cursor:pointer;font-weight:700;font-size:18px;list-style:none;min-height:32px}
+details summary::after{content:"+";float:right;color:var(--azul);font-size:24px;line-height:1}
+details[open] summary::after{content:"–"}
+details p{margin-top:10px}
+table{border-collapse:collapse;width:100%;margin-top:26px;font-size:16px}th,td{text-align:left;padding:14px 12px;border-bottom:1px solid #d9cfbf;vertical-align:top}th{font-size:15px;color:#3d5368}td.nos{font-weight:700;color:var(--navy);background:#efe5d3}th.nos{background:var(--navy);color:var(--ouro);border-radius:10px 10px 0 0}
+.duas{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px;margin-top:26px}
+.nao li::before{background:#b9c3c0!important}
+.cta-meio{text-align:center;margin-top:34px}
+.antes{background:#fff;border-radius:16px;padding:24px}.depois{background:var(--navy);color:var(--off);border-radius:16px;padding:24px}.depois li::before{background:var(--ouro)}
+.bonus{display:flex;gap:10px;align-items:baseline}.bonus b{color:var(--ouro);font-size:13px;flex:none}
+footer{padding:40px 0;color:var(--prata);font-size:14px;text-align:center}
+@media(max-width:820px){.heroG{grid-template-columns:1fr}.etapa{grid-template-columns:1fr;gap:8px}.faixa .w{grid-template-columns:1fr}section{padding:56px 0}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.scroll{overflow-x:auto}
+</style>
+</head>
+<body>
+<header class="hero">
+ <div class="w">
+  <div class="topo"><span class="marca">Agência <b>360</b></span><span>por Rafael Carvalho · RC Estratégia e Comunicação</span></div>
+  <div class="heroG">
+   <div>
+    <h1>Uma agência completa de IA dentro do seu Claude</h1>
+    <p class="sub">Pesquisa, marca, copy, artes, vídeo, página, tráfego, social media e relatório, feitos por 15 especialistas que conhecem o seu cliente. Sem contratar equipe, sem esperar fila de agência e sem mensalidade.</p>
+    <div class="acoes"><a class="btn" href="#planos">Quero a minha agência</a><a class="btn lin" href="#como">Como funciona</a></div>
+    <p class="nota">Pagamento único com 1 ano de atualizações. Roda na sua própria assinatura do Claude.</p>
+   </div>
+   <svg id="anel" viewBox="0 0 520 520" role="img" aria-label="Anel com os 15 especialistas da Agência 360 em volta do diretor"></svg>
+  </div>
+ </div>
+</header>
+
+<section class="claro">
+ <div class="w">
+  <h2>Você não precisa de mais um curso de IA. Precisa de alguém para fazer o trabalho.</h2>
+  <p class="sub">Quem entrega marketing sozinho passa o dia trocando de chapéu: pesquisa de manhã, legenda à tarde, arte à noite, relatório no fim de semana. Contratar uma equipe custa caro, e cada freelancer traz mais uma conversa para gerenciar. A Agência 360 coloca esses papéis dentro do Claude que você já paga, trabalhando juntos e com a marca do cliente na memória.</p>
+  <div class="grid3" id="publico"></div>
+ </div>
+</section>
+
+<section class="escuro" id="como">
+ <div class="w">
+  <h2>Como funciona</h2>
+  <p class="sub" style="color:var(--prata)">Três passos entre a compra e a primeira entrega.</p>
+  <div class="grid3" id="passos"></div>
+ </div>
+</section>
+
+<section class="escuro" style="padding-top:0">
+ <div class="w">
+  <h2>Os <span class="ouro">15 especialistas</span></h2>
+  <p style="color:var(--prata)">Cada um tem um papel e entra na hora certa. O diretor só passa para a próxima etapa quando a anterior está pronta, e a revisão confere tudo antes de chegar até você.</p>
+  <div class="etapas" id="etapas"></div>
+  <div class="cta-meio"><a class="btn" href="#planos">Quero a minha agência</a></div>
+ </div>
+</section>
+
+
+<section class="claro">
+ <div class="w">
+  <h2>Equipe tradicional ou Agência 360</h2>
+  <p class="sub">A mesma lista de entregas, com outra conta no fim do mês.</p>
+  <div class="scroll"><table>
+   <thead><tr><th></th><th>Contratar equipe ou freelancers</th><th class="nos">Agência 360</th></tr></thead>
+   <tbody id="comparativo"></tbody>
+  </table></div>
+  <div class="cta-meio"><a class="btn" href="#planos" style="background:var(--navy);color:var(--off)">Quero a minha agência</a></div>
+ </div>
+</section>
+
+<section class="escuro">
+ <div class="w">
+  <h2>Para quem é, e para quem não é</h2>
+  <div class="duas">
+   <div class="card"><h3 class="ouro">É para você se</h3><ul class="lista" id="sim"></ul></div>
+   <div class="card"><h3>Não é para você se</h3><ul class="lista nao" id="nao"></ul></div>
+  </div>
+ </div>
+</section>
+
+<section class="claro">
+ <div class="w heroG" style="align-items:start">
+  <div>
+   <h2>O que você recebe</h2>
+   <ul class="lista" id="recebe"></ul>
+   <h3 style="margin-top:24px">Bônus incluídos</h3>
+   <div id="bonus"></div>
+  </div>
+  <div class="card">
+   <h3>O que você precisa ter</h3>
+   <ul class="lista" id="requisitos"></ul>
+   <p class="cinza" style="font-size:15px;margin-top:12px">A assinatura do Claude é cobrada pela Anthropic, à parte, e o uso dos agentes conta nos limites do seu plano. A Agência 360 não cobra mensalidade.</p>
+  </div>
+ </div>
+</section>
+
+
+<section class="escuro">
+ <div class="w heroG" style="align-items:start">
+  <div>
+   <h2>Qual é a pegadinha?</h2>
+   <p style="color:var(--prata)">Nenhuma escondida. A Agência 360 roda dentro do Claude, e o Claude tem a assinatura dele, paga à Anthropic. É esse plano que faz os agentes trabalharem, e o uso conta nos limites dele. Fora isso, você paga uma vez e o plugin é seu. Não existe mensalidade nossa.</p>
+   <p style="color:var(--prata)">Os agentes também não substituem o seu olhar. Eles entregam rascunhos fortes, revisados por um especialista de qualidade, mas a aprovação final é sempre sua.</p>
+  </div>
+  <div class="card">
+   <h3>Quem criou</h3>
+   <p style="color:var(--prata)">Rafael Carvalho é jornalista, estrategista digital e produtor audiovisual, com mais de 10 anos em comunicação estratégica para governos, lideranças e empresas. À frente da RC Estratégia e Comunicação, montou a Agência 360 com o método que usa para colocar clientes à frente da concorrência: pesquisa primeiro, posicionamento claro, conteúdo com intenção e resultado medido.</p>
+  </div>
+ </div>
+</section>
+
+<section class="escuro" id="planos">
+ <div class="w">
+  <h2>Escolha o seu plano</h2>
+  <p style="color:var(--prata)">Pagamento único, com 1 ano de atualizações incluído. Depois disso, a renovação das atualizações é opcional, por cerca de 40% do valor do plano. O que você já instalou continua funcionando, renovando ou não.</p>
+  <div class="planos" id="lista-planos"></div>
+  <p class="nota" style="text-align:center">Pagamento pela Kiwify, no Pix, boleto ou cartão, com opção de parcelamento.</p>
+ </div>
+</section>
+
+<div class="faixa">
+ <div class="w">
+  <div><h2 style="margin:0 0 6px">Garantia de 7 dias</h2><p style="margin:0">Instale, rode com um cliente e veja o trabalho saindo. Se não for para você, peça o reembolso pela Kiwify em até 7 dias e recebe o valor de volta, sem precisar explicar. O risco fica comigo.</p></div>
+  <a class="btn" href="#planos" style="background:var(--navy);color:var(--off)">Quero a minha agência</a>
+ </div>
+</div>
+
+
+<section class="claro">
+ <div class="w">
+  <h2>Antes e depois da Agência 360</h2>
+  <div class="duas">
+   <div class="antes"><h3>Hoje</h3><ul class="lista nao" id="antes"></ul></div>
+   <div class="depois"><h3 class="ouro">Com a Agência 360</h3><ul class="lista" id="depois"></ul></div>
+  </div>
+  <div class="cta-meio"><a class="btn" href="#planos" style="background:var(--navy);color:var(--off)">Quero a minha agência</a></div>
+ </div>
+</section>
+
+<section class="claro">
+ <div class="w" style="max-width:820px">
+  <h2>Perguntas frequentes</h2>
+  <div id="faq"></div>
+ </div>
+</section>
+
+<footer>
+ <div class="w">Agência 360 · por Rafael Carvalho · RC Estratégia e Comunicação Ltda · CNPJ 70.083.083/0001-05<br><a href="termos.html">Termos de uso</a> · Claude e Claude Code são produtos da Anthropic. A Agência 360 é um produto independente e não é afiliada à Anthropic.</div>
+</footer>
+
+<script>
+{
+// Links de checkout da Kiwify: troque "#planos" pelo link de cada oferta quando o produto estiver criado.
+const CHECKOUT={essencial:'https://pay.kiwify.com.br/Z5JFKLU',instalacao:'https://pay.kiwify.com.br/VdB4N0r',agencia:'https://pay.kiwify.com.br/baaupft'};
+
+const especialistas=[
+ ['Skills','Prepara as habilidades e o padrão da agência',0],
+ ['Pesquisa','Mercado, público e concorrentes',1],
+ ['Marca','Posicionamento, tom de voz e identidade',2],
+ ['Copy de conteúdo','Posts, roteiros e legendas',3],
+ ['Copy de oferta','Página, anúncio e argumentos de venda',3],
+ ['Copy de conversa','Mensagens de WhatsApp, direct e e-mail',3],
+ ['Imagem','Artes e criativos, inclusive no Canva',4],
+ ['Vídeo','Roteiro, cortes e legendas',4],
+ ['Motion','Animações a partir de HTML',4],
+ ['Página','Landing pages prontas para publicar',4],
+ ['Automação','Fluxos de atendimento e follow-up',4],
+ ['Tráfego','Campanhas, públicos e orçamento',5],
+ ['Social media','Calendário e agendamento',5],
+ ['Revisão','Confere tudo contra a marca e o briefing',6],
+ ['Dados','Relatório do que funcionou e do que vendeu',7]
+];
+const nomesEtapa=['Preparação','Inteligência','Estratégia','Texto','Criação','Distribuição','Qualidade','Resultado'];
+
+const publico=[
+ ['Agências e social medias','Atenda mais clientes sem contratar, com cada cliente na sua pasta e no seu tom de voz.'],
+ ['Gestores de tráfego','Criativos, textos de anúncio e relatórios saindo junto com as campanhas.'],
+ ['Empreendedores','O marketing do seu negócio feito com método, sem depender de uma agência externa.'],
+ ['Consultores e mentores','Entregue para o cliente o plano e as peças, não só a orientação.']
+];
+const passos=[
+ ['Instale em 15 a 20 minutos','Siga o guia passo a passo. São comandos para copiar e colar, no Mac, Windows ou Linux.'],
+ ['Responda a entrevista','19 perguntas em 6 blocos montam o perfil do cliente: negócio, público, oferta, marca, concorrentes e canais.'],
+ ['Peça e receba','Diga o que precisa. O diretor aciona os especialistas na ordem certa e entrega tudo organizado em pastas.']
+];
+const recebe=[
+ 'Plugin Agência 360 para o Claude Code, com os 15 especialistas e o diretor',
+ 'Entrevista de configuração que monta o perfil de cada cliente',
+ 'Guia de instalação em PDF, passo a passo',
+ 'Acesso ao repositório privado, de onde chegam as atualizações',
+ '1 ano de atualizações, com melhorias e novos recursos'
+];
+const requisitos=[
+ 'Um computador com Mac, Windows ou Linux',
+ 'Um plano pago do Claude: Pro, Max ou Team',
+ 'O Claude Code instalado (o guia mostra como)',
+ 'Uma conta gratuita no GitHub, para receber o acesso'
+];
+const planos=[
+ {id:'essencial',nome:'Essencial',de:'397',preco:'297',det:'Preço de lançamento. Depois do lançamento, volta para R$ 397.',itens:['Plugin completo com os 15 especialistas','Guia de instalação em PDF','1 ano de atualizações','Uso por 1 pessoa'],cta:'Quero o Essencial'},
+ {id:'instalacao',nome:'Com instalação',preco:'597',det:'Para começar já com tudo funcionando.',selo:'Mais indicado',dest:true,itens:['Tudo do Essencial','Instalação feita junto com você, ao vivo, por vídeo','Configuração do seu primeiro cliente','1 ano de atualizações','Uso por 1 pessoa'],cta:'Quero com instalação'},
+ {id:'agencia',nome:'Licença agência',preco:'997',det:'Para equipes que atendem vários clientes.',itens:['Tudo do Essencial','Uso por até 5 pessoas da mesma empresa','Acesso ao repositório para cada pessoa','1 ano de atualizações'],cta:'Quero a licença agência'}
+];
+const faq=[
+ ['Preciso saber programar?','Não. A instalação é feita copiando e colando comandos que estão no guia, e o uso é por conversa em português. Se preferir não mexer nisso, o plano Com instalação inclui a instalação feita junto com você.'],
+ ['Tem algum custo além do plano que eu comprar?','Você precisa de uma assinatura paga do Claude (Pro, Max ou Team), cobrada pela Anthropic. O trabalho dos agentes usa os limites dessa assinatura. A Agência 360 não cobra mensalidade, e a renovação anual das atualizações é opcional.'],
+ ['Como recebo o acesso depois da compra?','Você informa o seu usuário do GitHub e recebe o convite para o repositório privado, junto com o guia de instalação.'],
+ ['Posso usar com vários clientes?','Sim. Cada cliente fica na sua própria pasta, com o seu perfil e a sua marca. A licença vale por pessoa, não por cliente.'],
+ ['Os agentes publicam sozinhos nas minhas redes?','Não sem você aprovar. Eles preparam as peças e o calendário, e podem agendar por ferramentas que você conectar ao Claude, como o Canva e o Metricool. Nada sai sem a sua revisão.'],
+ ['15 agentes não é complicado de gerenciar?','Você não gerencia os 15. Você fala com o diretor, que decide quem entra, em que ordem, e junta o resultado.'],
+ ['O conteúdo não vai ficar com cara de IA?','Cada agente trabalha a partir do perfil do cliente, com tom de voz, público e concorrentes, e a revisão confere tudo contra esse perfil antes de chegar até você. Mesmo assim, a última palavra é sua.'],
+ ['Por que não comprar um pacote barato de agentes soltos?','Agentes soltos não conversam entre si. Na Agência 360 eles trabalham em sequência, com uma entrevista que monta o perfil do cliente e um diretor que coordena a entrega.'],
+ ['Funciona no Windows?','Sim. O Claude Code roda no Mac, no Windows e no Linux, e o guia tem os comandos de cada um.'],
+ ['E se eu não renovar as atualizações?','O plugin continua funcionando do jeito que está no seu computador. Você só deixa de receber as versões novas.']
+];
+
+
+const comparativo=[
+ ['Custo','Salários ou mensalidades todos os meses','Pagamento único, mais o plano do Claude que você já tem'],
+ ['Tempo de resposta','Depende da fila e da agenda de cada pessoa','Na hora em que você pede'],
+ ['Conhecimento do cliente','Briefing repetido para cada profissional','Perfil do cliente salvo e lido por todos os agentes'],
+ ['Coordenação','Você cobra e junta o trabalho de cada um','O diretor distribui, junta e manda revisar'],
+ ['Se alguém sai','Recomeça a contratação','Os especialistas continuam no seu computador']
+];
+const sim=['Atende clientes de marketing e quer entregar mais sem contratar','Faz o marketing do próprio negócio e quer método','Já usa ou quer usar o Claude no trabalho','Gosta de revisar e aprovar, não de fazer tudo do zero'];
+const nao=['Procura um botão mágico que vende sozinho','Não quer assinar um plano pago do Claude','Não quer revisar nada antes de publicar','Espera atendimento de agência humana'];
+const bonus=[
+ ['Bônus 1','Cortador de silêncios para vídeos falados, que limpa pausas automaticamente'],
+ ['Bônus 2','Conversor de animações em HTML para vídeo MP4'],
+ ['Bônus 3','Modelos prontos de perfil do cliente e de organização de pastas']
+];
+const antes=['Um dia inteiro para uma semana de posts','Briefing repetido a cada peça','Arte, texto e relatório em ferramentas soltas','Cliente esperando a sua agenda abrir'];
+const depois=['A semana de conteúdo planejada numa sessão','O cliente explicado uma vez, na entrevista','Uma equipe que passa o trabalho de mão em mão','Você no papel de diretor: revisa, ajusta e entrega'];
+
+const $=id=>document.getElementById(id);
+$('publico').innerHTML=publico.map(([t,d])=>`<div class="card"><h3>${t}</h3><p class="cinza" style="margin:0">${d}</p></div>`).join('');
+$('passos').innerHTML=passos.map(([t,d],i)=>`<div class="card"><div class="num">${i+1}</div><h3>${t}</h3><p style="margin:0;color:var(--prata)">${d}</p></div>`).join('');
+$('etapas').innerHTML=nomesEtapa.map((n,e)=>`<div class="etapa"><div class="rot">${n}</div><div class="chips">${especialistas.filter(x=>x[2]===e).map(([a,b])=>`<div class="chip"><b>${a}</b><span>${b}</span></div>`).join('')}</div></div>`).join('');
+$('recebe').innerHTML=recebe.map(x=>`<li>${x}</li>`).join('');
+$('requisitos').innerHTML=requisitos.map(x=>`<li>${x}</li>`).join('');
+$('lista-planos').innerHTML=planos.map(p=>`<div class="plano${p.dest?' dest':''}">${p.selo?`<span class="selo">${p.selo}</span>`:''}<h3>${p.nome}</h3>${p.de?`<div style="text-decoration:line-through;opacity:.7;font-weight:600">R$ ${p.de}</div>`:''}<div class="preco"><small>R$ </small>${p.preco}</div><div class="det">${p.det}</div><ul class="lista">${p.itens.map(i=>`<li>${i}</li>`).join('')}</ul><a class="btn" href="${CHECKOUT[p.id]}">${p.cta}</a></div>`).join('');
+
+$('comparativo').innerHTML=comparativo.map(([a,b,c])=>`<tr><td><b>${a}</b></td><td>${b}</td><td class="nos">${c}</td></tr>`).join('');
+$('sim').innerHTML=sim.map(x=>`<li>${x}</li>`).join('');
+$('nao').innerHTML=nao.map(x=>`<li>${x}</li>`).join('');
+$('bonus').innerHTML=bonus.map(([a,b])=>`<p class="bonus"><b>${a}</b><span>${b}</span></p>`).join('');
+$('antes').innerHTML=antes.map(x=>`<li>${x}</li>`).join('');
+$('depois').innerHTML=depois.map(x=>`<li>${x}</li>`).join('');
+$('faq').innerHTML=faq.map(([q,a])=>`<details><summary>${q}</summary><p class="cinza">${a}</p></details>`).join('');
+
+// anel: diretor no centro, 15 especialistas em volta
+const svg=$('anel'),c=260,R=200;let s=`<defs><radialGradient id="g"><stop offset="0" stop-color="#1F4E8C"/><stop offset="1" stop-color="#1F4E8C" stop-opacity="0"/></radialGradient></defs><circle cx="${c}" cy="${c}" r="250" fill="url(#g)"/><circle cx="${c}" cy="${c}" r="${R}" fill="none" stroke="#C9D1CE" stroke-width="1.5" opacity=".7"/>`;
+especialistas.forEach(([n],i)=>{const a=-Math.PI/2+i*2*Math.PI/15,x=c+R*Math.cos(a),y=c+R*Math.sin(a);s+=`<line x1="${c}" y1="${c}" x2="${x}" y2="${y}" stroke="#D9B36A" stroke-width="1" opacity=".18"/>`});
+especialistas.forEach(([n],i)=>{const a=-Math.PI/2+i*2*Math.PI/15,x=c+R*Math.cos(a),y=c+R*Math.sin(a),lx=c+(R+26)*Math.cos(a),ly=c+(R+26)*Math.sin(a),anc=Math.abs(Math.cos(a))<.2?'middle':(Math.cos(a)>0?'start':'end');s+=`<circle cx="${x}" cy="${y}" r="9" fill="#D9B36A" stroke="#0B253F" stroke-width="3"/><text x="${lx}" y="${ly+4}" text-anchor="${anc}" font-size="12.5" font-weight="600" fill="#C9D1CE">${n}</text>`});
+s+=`<circle cx="${c}" cy="${c}" r="88" fill="#0B253F" stroke="#D9B36A" stroke-width="2"/><text x="${c}" y="${c+14}" text-anchor="middle" font-size="58" font-weight="900" fill="#F6F1E9">360</text><text x="${c}" y="${c+40}" text-anchor="middle" font-size="12" font-weight="700" fill="#D9B36A">DIRETOR</text>`;
+svg.innerHTML=s;
+}
+</script>
+</body>
+</html>
